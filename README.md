@@ -6,6 +6,3 @@ Se divide en dos secciones, la receta y la historia, en la historia verás un po
 
 ## Mucha charla
 Sin más, espero lo disfrutes, que lo has mucho, lo compartas y también le des tu propio toque
-
-## Emanuel ct
-voy a dejar mu huella por aca por el desparche. le quedo bonito 
